@@ -109,7 +109,7 @@ Various transmission and reception tests were conducted to validate communicatio
 
 ---
 
-# Key Learning Outcomes
+# Outcomes
 
 * LoRa hardware prototypes
 * Configuring LoRaWAN gateways
