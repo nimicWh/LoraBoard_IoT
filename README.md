@@ -97,7 +97,7 @@ Various transmission and reception tests were conducted to validate communicatio
 
 ---
 
-# Skills Demonstrated
+# Demonstrated
 
 * Hardware prototyping
 * Embedded systems development
@@ -111,7 +111,7 @@ Various transmission and reception tests were conducted to validate communicatio
 
 # Key Learning Outcomes
 
-* Designing and evaluating LoRa hardware prototypes
+* LoRa hardware prototypes
 * Configuring LoRaWAN gateways
 * Understanding packet transmission and gateway behaviour
 * Testing communication between LoRa nodes and cloud infrastructure
